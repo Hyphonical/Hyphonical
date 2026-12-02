@@ -1,3 +1,3 @@
 <p align="center">
-  <img alt="Header" src="scripts/Header.svg" width="100%">
+  <img alt="Hyphonical — latest public projects" src="Profile.png" width="100%">
 </p>
